@@ -78,6 +78,7 @@
     "xmrig",
     "xmrig-amd",
     "xmrig-cuda",
-    "bzminer", "bosminer", "vnish", "luxos"
+    "bzminer", "bosminer", "vnish", "luxos",
+    "braiinsos", "onezerominer", "rigel"
   ]
 }
