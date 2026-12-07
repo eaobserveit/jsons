@@ -44,6 +44,7 @@
     "wireshark",
     "zeek",
     "zenmap",
-    "zmap"
+    "zmap",
+"amass", "naabu", "subfinder"
   ]
 }
