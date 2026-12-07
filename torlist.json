@@ -10,11 +10,11 @@
   "icedragon",
   "yandex",
   "palemoon",
-  "iridum",
   "cocoon",
   "mullvad",
   "vivaldi",
   "duckduckgo",
   "cromite",
-  "onionbrowser", "orbot"
+  "onionbrowser", 
+  "orbot"
 ]}
